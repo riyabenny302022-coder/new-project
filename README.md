@@ -1,7 +1,10 @@
 # SmartRoute AI: Last-Mile E-Commerce Delivery Optimization
 
+## Summary
+SmartRoute AI is an intelligent routing concept designed to optimize last-mile e-commerce deliveries by combining historical delivery data, street network constraints, and real-time traffic signals to cut fuel use, delays, and failed first-attempt drop-offs.
+
 ## 1. Your idea in a nutshell
-**SmartRoute AI** is an intelligent routing concept designed to optimize last-mile e-commerce deliveries. It helps logistics teams assign stops, sequence routes dynamically, and reduce wasted fuel, time, and failed deliveries by combining historical delivery data with real-time traffic and customer availability signals.
+**SmartRoute AI** helps logistics teams assign stops, sequence routes dynamically, and reduce wasted fuel, time, and failed deliveries.
 
 ## 2. Background
 Last-mile delivery is often the most expensive and inefficient part of the e-commerce supply chain. Urban traffic congestion, unpredictable delivery windows, tight customer expectations, and failed first-attempt drop-offs drive up fuel costs, vehicle emissions, and driver workload.  
